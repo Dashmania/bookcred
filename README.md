@@ -46,7 +46,7 @@ Pasos de configuración:
 
 1. Crea un repositorio en GitHub y sube el proyecto a la rama `main`.
 2. Crea una cuenta/proyecto de Cloudflare Pages llamado `book` (plan Free disponible para sitios estáticos) o cambia `--project-name=book` en el workflow para que coincida.
-3. En GitHub → Settings → Secrets and variables → Actions, crea los secretos `CLOUDFLARE_API_TOKEN` (token con permiso de despliegue de Cloudflare Pages) y `CLOUDFLARE_ACCOUNT_ID`.
+3. En GitHub → Settings → Secrets and variables → Actions, crea el secreto `CLOUDFLARE_API_TOKEN` (token con permiso de despliegue de Cloudflare Pages). El ID de cuenta ya está definido en el workflow.
 4. Añade las variables de Actions `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY`. Son la URL y la clave pública/publishable del proyecto, nunca la `service_role`.
 5. En Supabase Auth, establece como URL del sitio el dominio `*.pages.dev` resultante y añade las URLs de redirección requeridas.
 6. El siguiente push a `main` ejecuta pruebas y despliegue; el enlace de producción aparece en Cloudflare Pages.
